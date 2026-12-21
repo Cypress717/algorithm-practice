@@ -1,39 +1,39 @@
-# LeetCode Hot 100 & Algorithm Practice
+# Algorithm Practice
 
-基于 Python 的算法学习与刷题记录。
+基于 Python 的算法学习与刷题记录，主要按照《代码随想录》的知识体系推进，并结合 LeetCode 题目进行练习。
 
-主要参考《代码随想录》和 LeetCode Hot 100，按照数据结构与算法知识点分类整理，记录解题思路、代码实现及复杂度分析。
+本仓库记录题目代码、解题思路、复杂度分析和阶段性学习进度，同时通过 Git 进行版本管理。
 
-## 📚 Learning Resources
+## 学习资源
 
 - [代码随想录](https://programmercarl.com/)
 - [代码随想录 GitHub](https://github.com/youngyangyang04/leetcode-master)
-- [LeetCode Hot 100](https://leetcode.cn/studyplan/top-100-liked/)
 - [LeetCode](https://leetcode.cn/)
 
-## 🗂️ Repository Structure
+## 仓库结构
 
 | 目录 | 内容 |
 |---|---|
-| 01_array | 数组 |
-| 02_linked_list | 链表 |
-| 03_hash_table | 哈希表 |
-| 04_string | 字符串 |
-| 05_two_pointers | 双指针 |
-| 06_stack_queue | 栈与队列 |
-| 07_binary_tree | 二叉树 |
-| 08_backtracking | 回溯算法 |
-| 09_greedy | 贪心算法 |
-| 10_dynamic_programming | 动态规划 |
-| 11_monotonic_stack | 单调栈 |
-| 12_graph | 图论 |
-| 13_other | 其他算法 |
+| `templates/` | 刷题代码模板 |
+| `01_array/` | 数组 |
+| `02_linked_list/` | 链表 |
+| `03_hash_table/` | 哈希表 |
+| `04_string/` | 字符串 |
+| `05_two_pointers/` | 双指针 |
+| `06_stack_queue/` | 栈与队列 |
+| `07_binary_tree/` | 二叉树 |
+| `08_backtracking/` | 回溯算法 |
+| `09_greedy/` | 贪心算法 |
+| `10_dynamic_programming/` | 动态规划 |
+| `11_monotonic_stack/` | 单调栈 |
+| `12_graph/` | 图论 |
+| `13_other/` | 其他算法 |
 
-## 📈 Learning Progress
+## 刷题进度
 
-| 模块 | 完成数量 | 状态 |
+| 模块 | 已完成 | 当前状态 |
 |---|---:|---|
-| 数组 | 1 | 进行中 |
+| 数组 | 2 | 进行中 |
 | 链表 | 0 | 未开始 |
 | 哈希表 | 0 | 未开始 |
 | 字符串 | 0 | 未开始 |
@@ -47,32 +47,40 @@
 | 图论 | 0 | 未开始 |
 | 其他 | 0 | 未开始 |
 
-## 💻 Language & Environment
+### 数组篇已完成题目
 
-- Language: Python 3
-- IDE: Visual Studio Code
-- Version Control: Git
-- Repository Hosting: GitHub
+- [704. 二分查找](https://leetcode.cn/problems/binary-search/)
+- [27. 移除元素](https://leetcode.cn/problems/remove-element/)
 
-## 📝 Code Standards
+## 开发环境
 
-每道题目尽量包含：
+- 编程语言：Python 3
+- IDE：Visual Studio Code
+- 版本管理：Git
+- 代码托管：GitHub
 
-- 题目编号及名称
-- 题目链接
-- 所属知识点
-- 解题思路
-- Python 代码实现
-- 时间复杂度
-- 空间复杂度
+## 代码规范
 
-## 🎯 Learning Goals
+每道题尽量包含以下内容：
 
-- 系统掌握常见数据结构与算法
-- 完成代码随想录核心刷题路线
-- 掌握 LeetCode Hot 100
-- 提高算法设计与编程能力
-- 建立规范的代码管理习惯
+1. 题目编号、名称及链接
+2. 涉及的数据结构或算法
+3. 解题思路与关键步骤
+4. Python 代码实现
+5. 时间复杂度与空间复杂度
+6. 易错点或复习记录
+
+## Git 提交规范
+
+按照修改类型使用语义化提交信息：
+
+- `feat`：新增题目或算法实现
+- `fix`：修复代码问题
+- `refactor`：重构或调整代码结构
+- `docs`：更新 README 或学习笔记
+- `style`：代码格式调整
+
+每完成一道题，尽量单独提交一次，保持提交历史清晰。
 
 ---
 

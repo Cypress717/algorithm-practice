@@ -33,7 +33,7 @@
 
 | 模块 | 已完成 | 当前状态 |
 |---|---:|---|
-| 数组 | 2 | 进行中 |
+| 数组 | 5 | 进行中 |
 | 链表 | 0 | 未开始 |
 | 哈希表 | 0 | 未开始 |
 | 字符串 | 0 | 未开始 |
@@ -51,6 +51,9 @@
 
 - [704. 二分查找](https://leetcode.cn/problems/binary-search/)
 - [27. 移除元素](https://leetcode.cn/problems/remove-element/)
+- [977. 有序数组的平方](https://leetcode.cn/problems/squares-of-a-sorted-array/)
+- [209. 长度最小的子数组](https://leetcode.cn/problems/minimum-size-subarray-sum/)
+- [59. 螺旋矩阵 II](https://leetcode.cn/problems/spiral-matrix-ii/)
 
 ## 开发环境
 
@@ -80,7 +83,7 @@
 - `docs`：更新 README 或学习笔记
 - `style`：代码格式调整
 
-每完成一道题，尽量单独提交一次，保持提交历史清晰。
+每完成一道题，尽量单独提交一次，保持提交历史清晰。README 在当天刷题结束后统一更新。
 
 ---
 

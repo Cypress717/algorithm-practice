@@ -2,7 +2,7 @@
 题目：977.有序数组的平方
 链接：https://leetcode.cn/problems/squares-of-a-sorted-array/
 
-知识点：
+知识点：数组、双指针
 难度：简单
 
 解题思路：

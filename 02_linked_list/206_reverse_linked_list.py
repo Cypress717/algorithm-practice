@@ -26,15 +26,38 @@ class ListNode:
 
 class Solution:
 
+    # 双指针法
+    # def reverseList(self, head: ListNode | None) -> ListNode | None:
+    #     pre = None
+    #     cur = head
+    #     while cur:
+    #         tmp = cur.next
+    #         cur.next = pre
+    #         pre = cur
+    #         cur = tmp
+    #     return pre
+
+    # 考研头插法实现链表逆置（带头节点）
+    # def reverseList(self, head: ListNode | None) -> ListNode | None:
+    #     dummy = ListNode(0)
+    #     cur = head
+    #     while cur:
+    #         tmp = cur.next
+    #         cur.next = dummy.next
+    #         dummy.next = cur
+    #         cur = tmp
+    #     return dummy.next
+
+    # 考研头插法实现链表逆置（不带头节点）
     def reverseList(self, head: ListNode | None) -> ListNode | None:
-        pre = None
+        new_head = None
         cur = head
         while cur:
             tmp = cur.next
-            cur.next = pre
-            pre = cur
+            cur.next = new_head
+            new_head = cur
             cur = tmp
-        return pre
+        return new_head
 
 
 if __name__ == "__main__":

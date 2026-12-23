@@ -1,5 +1,7 @@
 """
 题目：704. 二分查找
+链接：https://leetcode.cn/problems/binary-search/
+
 知识点：数组、二分查找
 难度：简单
 

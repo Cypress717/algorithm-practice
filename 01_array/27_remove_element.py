@@ -1,5 +1,7 @@
 """
 题目：27. 移除元素
+链接：https://leetcode.cn/problems/remove-element/
+
 知识点：数组、快慢指针
 难度：简单
 
@@ -13,6 +15,7 @@ slow 指向有效元素的存放位置。
 时间复杂度：O(n)
 空间复杂度：O(1)
 """
+
 
 class Solution:
 

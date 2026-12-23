@@ -24,9 +24,6 @@ class ListNode:
 class Solution:
 
     def removeElements(self, head: ListNode | None, val: int) -> ListNode | None:
-        """
-        算法实现
-        """
         dummy = ListNode(0)
         dummy.next = head
         current = dummy

@@ -33,8 +33,8 @@
 
 | 模块 | 已完成 | 当前状态 |
 |---|---:|---|
-| 数组 | 5 | 进行中 |
-| 链表 | 0 | 未开始 |
+| 数组 | 5 | 已完成当前阶段 |
+| 链表 | 3 | 进行中 |
 | 哈希表 | 0 | 未开始 |
 | 字符串 | 0 | 未开始 |
 | 双指针 | 0 | 未开始 |
@@ -55,10 +55,17 @@
 - [209. 长度最小的子数组](https://leetcode.cn/problems/minimum-size-subarray-sum/)
 - [59. 螺旋矩阵 II](https://leetcode.cn/problems/spiral-matrix-ii/)
 
+### 链表篇已完成题目
+
+- [203. 移除链表元素](https://leetcode.cn/problems/remove-linked-list-elements/)
+- [707. 设计链表](https://leetcode.cn/problems/design-linked-list/)
+- [206. 反转链表](https://leetcode.cn/problems/reverse-linked-list/)
+
 ## 开发环境
 
 - 编程语言：Python 3
 - IDE：Visual Studio Code
+- 代码格式化：Black Formatter
 - 版本管理：Git
 - 代码托管：GitHub
 

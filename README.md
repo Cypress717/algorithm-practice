@@ -34,7 +34,7 @@
 | 模块 | 已完成 | 当前状态 |
 |---|---:|---|
 | 数组 | 5 | 已完成当前阶段 |
-| 链表 | 3 | 进行中 |
+| 链表 | 7 | 进行中 |
 | 哈希表 | 0 | 未开始 |
 | 字符串 | 0 | 未开始 |
 | 双指针 | 0 | 未开始 |
@@ -60,6 +60,10 @@
 - [203. 移除链表元素](https://leetcode.cn/problems/remove-linked-list-elements/)
 - [707. 设计链表](https://leetcode.cn/problems/design-linked-list/)
 - [206. 反转链表](https://leetcode.cn/problems/reverse-linked-list/)
+- [24. 两两交换链表中的节点](https://leetcode.cn/problems/swap-nodes-in-pairs/)
+- [19. 删除链表的倒数第 N 个结点](https://leetcode.cn/problems/remove-nth-node-from-end-of-list/)
+- [160. 相交链表](https://leetcode.cn/problems/intersection-of-two-linked-lists/)
+- [142. 环形链表 II](https://leetcode.cn/problems/linked-list-cycle-ii/)
 
 ## 开发环境
 

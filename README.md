@@ -35,7 +35,7 @@
 |---|---:|---|
 | 数组 | 5 | 已完成当前阶段 |
 | 链表 | 9 | 已完成当前阶段 |
-| 哈希表 | 1 | 进行中 |
+| 哈希表 | 5 | 进行中 |
 | 字符串 | 0 | 未开始 |
 | 双指针 | 0 | 未开始 |
 | 栈与队列 | 0 | 未开始 |
@@ -70,6 +70,10 @@
 ### 哈希表篇已完成题目
 
 - [242. 有效的字母异位词](https://leetcode.cn/problems/valid-anagram/)
+- [349. 两个数组的交集](https://leetcode.cn/problems/intersection-of-two-arrays/)
+- [202. 快乐数](https://leetcode.cn/problems/happy-number/)
+- [1. 两数之和](https://leetcode.cn/problems/two-sum/)
+- [454. 四数相加 II](https://leetcode.cn/problems/4sum-ii/)
 
 ## 开发环境
 

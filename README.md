@@ -35,7 +35,7 @@
 |---|---:|---|
 | 数组 | 5 | 已完成当前阶段 |
 | 链表 | 9 | 已完成当前阶段 |
-| 哈希表 | 5 | 进行中 |
+| 哈希表 | 8 | 进行中 |
 | 字符串 | 0 | 未开始 |
 | 双指针 | 0 | 未开始 |
 | 栈与队列 | 0 | 未开始 |
@@ -74,6 +74,9 @@
 - [202. 快乐数](https://leetcode.cn/problems/happy-number/)
 - [1. 两数之和](https://leetcode.cn/problems/two-sum/)
 - [454. 四数相加 II](https://leetcode.cn/problems/4sum-ii/)
+- [383. 赎金信](https://leetcode.cn/problems/ransom-note/)
+- [15. 三数之和](https://leetcode.cn/problems/3sum/)
+- [18. 四数之和](https://leetcode.cn/problems/4sum/)
 
 ## 开发环境
 
